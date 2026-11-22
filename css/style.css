@@ -483,3 +483,8 @@ html:not([lang="en"]) .b-en, html[lang="en"] .b-es { display: none; }
 .badge--ios, .badge--gp-on { transition: transform .25s var(--ease), filter .25s; }
 .badge--ios:hover, .badge--gp-on:hover { transform: translateY(-3px); filter: drop-shadow(0 8px 18px rgba(255, 154, 61, .55)); }
 @media (max-width: 760px) { .stores--badges .badge--ios img { height: 43px; } .wall__cta .badge--ios img { height: 43px; } }
+
+/* Wallsmith badges outside the app cards: same visible height, Google Play live */
+:not(.stores--badges) > .badge--ios img { height: 47px; }
+:not(.stores--badges) > .badge--gp-on img { height: 62px; }
+@media (max-width: 760px) { :not(.stores--badges) > .badge--ios img { height: 43px; } :not(.stores--badges) > .badge--gp-on img { height: 56px; } }

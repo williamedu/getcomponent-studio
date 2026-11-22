@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=5">
+<link rel="stylesheet" href="../css/style.css?v=23">
 <link rel="stylesheet" href="wallsmith.css?v=7">
 </head>
 <body class="ws">
@@ -39,7 +39,7 @@
   <div class="wsh__shade"></div>
   <div class="wrap wsh__in">
     <div class="wsh__copy">
-      <p class="tag tag--wall"><span class="dot"></span><span data-i18n="tag">Disponible en App Store · Android próximamente</span></p>
+      <p class="tag tag--wall"><span class="dot"></span><span data-i18n="tag">Disponible en App Store y Google Play</span></p>
       <h1>Wallsmith</h1>
       <p class="wsh__lead" data-i18n="lead">Estrategia por turnos en pixel art. Llega primero a la meta, pero tu rival puede cerrarte el paso con muros. Piensa dos pasos adelante.</p>
       <ul class="chips">
@@ -50,7 +50,7 @@
       </ul>
       <div class="wsh__cta">
         <a class="badge badge--ios" href="https://apps.apple.com/do/app/wallsmith-juego-quoridor/id6826942004" target="_blank" rel="noopener" aria-label="Descargar Wallsmith en App Store"><img class="b-es" src="../assets/badges/appstore-es.svg" alt="Descárgalo en el App Store" height="44"><img class="b-en" src="../assets/badges/appstore-en.svg" alt="Download on the App Store" height="44"></a>
-          <span class="badge badge--gp" aria-label="Google Play: próximamente"><img class="b-es" src="../assets/badges/googleplay-es.png" alt="Disponible en Google Play" height="62"><img class="b-en" src="../assets/badges/googleplay-en.png" alt="Get it on Google Play" height="62"><em data-i18n="gp.soon">Próximamente</em></span>
+          <a class="badge badge--gp badge--gp-on" href="https://play.google.com/store/apps/details?id=com.williamedu.wallrush" target="_blank" rel="noopener" aria-label="Descargar Wallsmith en Google Play"><img class="b-es" src="../assets/badges/googleplay-es.png" alt="Disponible en Google Play" height="62"><img class="b-en" src="../assets/badges/googleplay-en.png" alt="Get it on Google Play" height="62"></a>
       </div>
       <p class="wsh__soon" data-i18n="soon">Gratis con anuncios. Compras opcionales dentro del juego.</p>
     </div>
@@ -129,7 +129,7 @@
     <p data-i18n="cta.p">¿Preguntas o ideas para Wallsmith? Escríbenos.</p>
     <p class="cta__links">
       <a class="badge badge--ios" href="https://apps.apple.com/do/app/wallsmith-juego-quoridor/id6826942004" target="_blank" rel="noopener" aria-label="Descargar Wallsmith en App Store"><img class="b-es" src="../assets/badges/appstore-es.svg" alt="Descárgalo en el App Store" height="44"><img class="b-en" src="../assets/badges/appstore-en.svg" alt="Download on the App Store" height="44"></a>
-          <span class="badge badge--gp" aria-label="Google Play: próximamente"><img class="b-es" src="../assets/badges/googleplay-es.png" alt="Disponible en Google Play" height="62"><img class="b-en" src="../assets/badges/googleplay-en.png" alt="Get it on Google Play" height="62"><em data-i18n="gp.soon">Próximamente</em></span>
+          <a class="badge badge--gp badge--gp-on" href="https://play.google.com/store/apps/details?id=com.williamedu.wallrush" target="_blank" rel="noopener" aria-label="Descargar Wallsmith en Google Play"><img class="b-es" src="../assets/badges/googleplay-es.png" alt="Disponible en Google Play" height="62"><img class="b-en" src="../assets/badges/googleplay-en.png" alt="Get it on Google Play" height="62"></a>
       <a class="store" href="https://williamedu.github.io/wallrush-legal/soporte.html" target="_blank" rel="noopener" data-i18n="support">Soporte →</a>
       <a class="store" href="../" data-i18n="cta.studio">Más juegos del estudio →</a>
     </p>
@@ -153,7 +153,7 @@
   const $$ = (s) => [...document.querySelectorAll(s)];
   const en = {
     'nav.back': '← All games', 'nav.modes': 'Modes', 'nav.golem': 'The Golem', 'nav.feat': 'Features',
-    'tag': 'Available on the App Store · Android coming soon', 'ios': 'Download on the App Store', 'gp': 'Android · coming soon',
+    'tag': 'Available on the App Store and Google Play', 'ios': 'Download on the App Store', 'gp': 'Get it on Google Play',
     'lead': 'Turn-based strategy in pixel art. Reach the goal first, but your rival can block your way with walls. Think two steps ahead.',
     'c1': '45 levels', 'c2': 'Many game modes', 'c3': '3 bosses', 'c4': 'Online and up to 4 players', 'gp.soon': 'Coming soon',
     'soon': 'Free with ads. Optional in-game purchases.', 'live': 'REAL GAMEPLAY',

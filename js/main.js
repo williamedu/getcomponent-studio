@@ -39,7 +39,7 @@
     'kok.f3t': 'Explore and solve', 'kok.f3': 'Puzzles, inventory and secrets.',
     'kok.f4t': 'Environmental story', 'kok.f4': 'The world tells you what happened.',
     'mob.eyebrow': 'Mobile games · iOS and Android', 'mob.title': 'Short sessions. One more round.',
-    'wall.tag': 'Available on the App Store', 'wall.more': 'See the game →', 
+    'wall.tag': 'Available on the App Store and Google Play', 'wall.more': 'See the game →', 
     'wall.lead': 'Turn-based strategy in pixel art. Reach the goal first and slow your rival down with walls.',
     'wall.c1': '45 levels', 'wall.c2': '3 bosses', 'wall.c3': 'Online', 'gp.soon': 'Coming soon',
     'duck.sub': 'One-tap arcade', 'duck.more': 'Learn more →',
