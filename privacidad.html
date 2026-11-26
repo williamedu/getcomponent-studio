@@ -27,7 +27,7 @@
   <!-- ===================== ENGLISH ===================== -->
   <article class="documento" id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="fecha">Last updated: November 11, 2026</p>
+    <p class="fecha">Last updated: November 26, 2026</p>
 
     <p>This policy explains what data <strong>Pixel Agent Department</strong> (the "App": the Windows game, its local engine and our server) accesses, why, where it is stored and how you can delete it. The App is made by GetComponent Studio ("we"). Contact: <a href="mailto:getcomponentstudio@gmail.com">getcomponentstudio@gmail.com</a>.</p>
 
@@ -36,7 +36,7 @@
       <li>Your <strong>videos go directly from your PC</strong> to Instagram, TikTok or YouTube. They never pass through our server.</li>
       <li>Your <strong>access tokens are stored encrypted on your PC</strong> (Windows DPAPI). Our server only relays them once during sign-in and deletes them.</li>
       <li>Our server keeps an <strong>anonymous installation ID</strong>, your plan, AI usage counters and the name/ID of the accounts you connected.</li>
-      <li>We do <strong>not sell</strong> data, show ads, use tracking cookies or analytics, or share data between users.</li>
+      <li>We do <strong>not sell</strong> data, show ads, use advertising or tracking cookies, or share data between users. Our website only counts visits anonymously (see section 4).</li>
       <li>Nothing is published or replied to without your approval in the App.</li>
     </ul>
 
@@ -74,10 +74,22 @@
       <li><strong>Technical logs</strong> (Google Cloud Logging): request time, anonymous ID, errors. They do not contain tokens or your texts. Google keeps them for 30 days.</li>
     </ul>
 
-    <h2>4. AI-written captions</h2>
+    <h2>4. Information stored on or read from your device, and cookies</h2>
+    <p>The App stores and reads information on your device. It does so only so that the App works, and never for advertising:</p>
+    <ul>
+      <li><strong>App data folder</strong> (<code>%LOCALAPPDATA%\PixelAgentDepartment</code>): your encrypted access tokens, the names of the connected accounts, the job queue and history of your posts (titles, captions, dates, links and status), the anonymous installation ID, your license, your settings and technical log files.</li>
+      <li><strong>Game settings</strong> (<code>%USERPROFILE%\AppData\LocalLow\GetComponent Studio\Pixel Department</code>): language, volume, window size and similar preferences.</li>
+      <li><strong>Device information the App reads:</strong> the Windows version and a one-way summary (hash) of the Windows machine ID for the license (see section 3), and the video files you choose to cut or publish. Your videos are not sent to our server.</li>
+      <li><strong>Night shift:</strong> if you turn it on, one entry in your Windows user's startup list (see section 3).</li>
+      <li><strong>Cookies and the App:</strong> the App itself does not place or read cookies. When you connect a network, its official sign-in page opens in your web browser, and Google / YouTube, Meta or TikTok may place or read their own cookies there under their own policies. The App does not access those cookies.</li>
+      <li><strong>Our website</strong> (getcomponentstudio.com) does not use advertising or tracking cookies. A small script of our own counts visits: it keeps a temporary mark in your browser's session storage (deleted when you close the tab) so that each visit is counted once, and our server records the page visited, the site you came from, the type of device, the operating system and the country. Your IP address is not stored: it is turned into an irreversible code (hash) that changes every day and every month and is only used to count unique visitors. These statistics are deleted after about 400 days. The counter is turned off if your browser sends "Do Not Track" or "Global Privacy Control". Our hosting provider, Cloudflare, may place strictly necessary security cookies.</li>
+    </ul>
+    <p>You can delete everything the App stored on your PC by disconnecting your accounts and deleting the folders above, and you can delete cookies at any time in your browser settings.</p>
+
+    <h2>5. AI-written captions</h2>
     <p>If your plan includes AI captions, the information you type about a clip (title, topic, tone, language and target networks) is sent through our server to <strong>Anthropic</strong> (Claude API) to write the captions. <strong>The video is not sent.</strong> We do not store the texts on our server. Anthropic processes them under its commercial terms. You always review and can edit the captions before anything is published.</p>
 
-    <h2>5. Service providers</h2>
+    <h2>6. Service providers</h2>
     <ul>
       <li><strong>Google Firebase / Google Cloud</strong> (server, database, logs): <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
       <li><strong>Anthropic</strong> (AI captions): <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.</li>
@@ -85,19 +97,20 @@
       <li><strong>Meta / Instagram</strong>, <strong>TikTok</strong> and <strong>Google / YouTube</strong> receive what you publish through their APIs, under their own policies.</li>
     </ul>
 
-    <h2>6. YouTube and Google user data</h2>
+    <h2>7. YouTube and Google user data</h2>
     <p>The App uses <strong>YouTube API Services</strong>. By connecting YouTube you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's processing is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can revoke the App's access at any time from your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.</p>
     <p>Pixel Agent Department's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use YouTube data for advertising, do not sell it, do not let humans read it (except with your consent for support, for security, or to comply with the law), and do not use it to train AI models.</p>
 
-    <h2>7. How long we keep data</h2>
+    <h2>8. How long we keep data</h2>
     <ul>
       <li>On your PC: until you disconnect the account (the token is deleted) or delete the App's folder.</li>
       <li>Stats shown in the offices are fetched again from each network when you open them.</li>
+      <li><strong>YouTube data:</strong> data obtained from YouTube API Services (such as the IDs and links of the videos you uploaded and your subscriber count) is kept on your PC for at most 30 days and then deleted automatically; stats are requested again from YouTube every time you open the YouTube office. When you disconnect YouTube in the App, it deletes your token and that YouTube data from your PC and revokes the App's access in your Google Account.</li>
       <li>On our server: the installation record and usage counters while you use the App; we delete them on request (see <a href="borrar-datos.html">Data deletion</a>).</li>
       <li>Purchase records: while your license exists and for as long as tax and accounting rules require us to keep proof of the sale. If you ask us to delete your data, we unlink them from your installation but keep the payment record itself for that time. PayPal keeps its own records under its policy.</li>
     </ul>
 
-    <h2>8. Your choices and rights</h2>
+    <h2>9. Your choices and rights</h2>
     <p>You can disconnect any network in the App (<em>Accounts → Disconnect</em>) and revoke access on the network itself:</p>
     <ul>
       <li>Google / YouTube: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></li>
@@ -106,23 +119,23 @@
     </ul>
     <p>You can ask us to access, correct or delete the data on our server by writing to <a href="mailto:getcomponentstudio@gmail.com">getcomponentstudio@gmail.com</a>. Instructions: <a href="borrar-datos.html">Data deletion</a>.</p>
 
-    <h2>9. Security</h2>
+    <h2>10. Security</h2>
     <p>Connections use HTTPS. Tokens are encrypted on your PC. Our database and storage are closed to the public (only our server functions can access them), and app secrets are kept in Google Secret Manager.</p>
 
-    <h2>10. Children</h2>
+    <h2>11. Children</h2>
     <p>The App is not directed to children under 13, and Instagram, TikTok and YouTube have their own minimum ages. Do not connect accounts that you are not allowed to manage.</p>
 
-    <h2>11. Changes</h2>
+    <h2>12. Changes</h2>
     <p>If this policy changes, we will update this page and its date. Important changes will also be announced in the App.</p>
 
-    <h2>12. Contact</h2>
+    <h2>13. Contact</h2>
     <p>GetComponent Studio, the Dominican Republic. Email: <a href="mailto:getcomponentstudio@gmail.com">getcomponentstudio@gmail.com</a>.</p>
   </article>
 
   <!-- ===================== ESPAÑOL ===================== -->
   <article class="documento" id="es" lang="es">
     <h1>Política de privacidad</h1>
-    <p class="fecha">Última actualización: 11 de noviembre de 2026</p>
+    <p class="fecha">Última actualización: 26 de noviembre de 2026</p>
 
     <p>Esta política explica qué datos usa <strong>Pixel Agent Department</strong> (la «App»: el juego para Windows, su motor local y nuestro servidor), para qué, dónde se guardan y cómo puedes borrarlos. La App la hace GetComponent Studio («nosotros»). Contacto: <a href="mailto:getcomponentstudio@gmail.com">getcomponentstudio@gmail.com</a>.</p>
 
@@ -131,7 +144,7 @@
       <li>Tus <strong>videos van directos de tu PC</strong> a Instagram, TikTok o YouTube. Nunca pasan por nuestro servidor.</li>
       <li>Los <strong>accesos a tus cuentas (tokens) se guardan cifrados en tu PC</strong> (DPAPI de Windows). Nuestro servidor solo los pasa una vez al conectar la cuenta y los borra.</li>
       <li>Nuestro servidor guarda un <strong>identificador anónimo</strong> de la instalación, tu plan, el uso de la IA y el nombre y el ID de las cuentas que conectaste.</li>
-      <li><strong>No vendemos</strong> datos, no ponemos anuncios, no usamos cookies de seguimiento ni analítica, y no compartimos datos entre usuarios.</li>
+      <li><strong>No vendemos</strong> datos, no ponemos anuncios, no usamos cookies de publicidad ni de seguimiento, y no compartimos datos entre usuarios. Nuestra web solo cuenta las visitas de forma anónima (ver el apartado 4).</li>
       <li>No se publica ni se responde nada sin tu aprobación en la App.</li>
     </ul>
 
@@ -169,10 +182,22 @@
       <li><strong>Registros técnicos</strong> (Google Cloud Logging): hora de cada petición, identificador anónimo y errores. No contienen tokens ni tus textos. Google los guarda 30 días.</li>
     </ul>
 
-    <h2>4. Textos escritos con IA</h2>
+    <h2>4. Información que se guarda o se lee en tu equipo, y cookies</h2>
+    <p>La App guarda y lee información en tu equipo. Lo hace solo para funcionar, nunca para publicidad:</p>
+    <ul>
+      <li><strong>Carpeta de datos de la App</strong> (<code>%LOCALAPPDATA%\PixelAgentDepartment</code>): tus tokens cifrados, los nombres de las cuentas conectadas, la cola y el historial de tus publicaciones (títulos, textos, fechas, enlaces y estado), el identificador anónimo de la instalación, tu licencia, tus ajustes y registros técnicos.</li>
+      <li><strong>Ajustes del juego</strong> (<code>%USERPROFILE%\AppData\LocalLow\GetComponent Studio\Pixel Department</code>): idioma, volumen, tamaño de la ventana y otras preferencias parecidas.</li>
+      <li><strong>Información del equipo que lee la App:</strong> la versión de Windows y un resumen de un solo sentido (hash) del identificador de Windows para la licencia (ver el apartado 3), y los archivos de video que eliges cortar o publicar. Tus videos no se envían a nuestro servidor.</li>
+      <li><strong>Turno nocturno:</strong> si lo activas, una entrada en la lista de inicio de tu usuario de Windows (ver el apartado 3).</li>
+      <li><strong>Cookies y la App:</strong> la App no pone ni lee cookies. Al conectar una red, su página oficial de inicio de sesión se abre en tu navegador, y Google / YouTube, Meta o TikTok pueden poner o leer allí sus propias cookies según sus políticas. La App no accede a esas cookies.</li>
+      <li><strong>Nuestra web</strong> (getcomponentstudio.com) no usa cookies de publicidad ni de seguimiento. Un pequeño programa propio cuenta las visitas: guarda una marca temporal en el almacenamiento de sesión de tu navegador (se borra al cerrar la pestaña) para contar cada visita una sola vez, y nuestro servidor anota la página, la web de la que llegaste, el tipo de dispositivo, el sistema operativo y el país. Tu dirección IP no se guarda: se convierte en un código irreversible (hash) que cambia cada día y cada mes y solo sirve para contar visitantes únicos. Estas estadísticas se borran a los 400 días más o menos. El contador se apaga si tu navegador envía «Do Not Track» o «Global Privacy Control». Nuestro proveedor de alojamiento, Cloudflare, puede poner cookies de seguridad estrictamente necesarias.</li>
+    </ul>
+    <p>Puedes borrar todo lo que la App guardó en tu PC desconectando tus cuentas y borrando las carpetas de arriba, y puedes borrar las cookies cuando quieras en los ajustes de tu navegador.</p>
+
+    <h2>5. Textos escritos con IA</h2>
     <p>Si tu plan incluye los textos con IA, lo que escribes sobre un clip (título, tema, tono, idioma y redes) se envía, a través de nuestro servidor, a <strong>Anthropic</strong> (API de Claude) para redactar los textos. <strong>El video no se envía.</strong> No guardamos los textos en nuestro servidor. Anthropic los trata según sus condiciones comerciales. Siempre revisas y puedes cambiar los textos antes de publicar.</p>
 
-    <h2>5. Proveedores</h2>
+    <h2>6. Proveedores</h2>
     <ul>
       <li><strong>Google Firebase / Google Cloud</strong> (servidor, base de datos y registros): <a href="https://policies.google.com/privacy?hl=es">Política de privacidad de Google</a>.</li>
       <li><strong>Anthropic</strong> (textos con IA): <a href="https://www.anthropic.com/legal/privacy">Política de privacidad de Anthropic</a>.</li>
@@ -180,19 +205,20 @@
       <li><strong>Meta / Instagram</strong>, <strong>TikTok</strong> y <strong>Google / YouTube</strong> reciben lo que publicas por sus API, según sus propias políticas.</li>
     </ul>
 
-    <h2>6. Datos de YouTube y de Google</h2>
+    <h2>7. Datos de YouTube y de Google</h2>
     <p>La App usa los <strong>servicios de la API de YouTube</strong>. Al conectar YouTube aceptas los <a href="https://www.youtube.com/t/terms">Términos del servicio de YouTube</a>, y lo que hace Google con tus datos lo cubre la <a href="https://policies.google.com/privacy?hl=es">Política de privacidad de Google</a>. Puedes retirar el acceso de la App cuando quieras en los <a href="https://myaccount.google.com/permissions">permisos de tu cuenta de Google</a>.</p>
     <p>El uso y la transferencia que hace Pixel Agent Department de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado. No usamos los datos de YouTube para publicidad, no los vendemos, no los lee ninguna persona (salvo con tu permiso para darte soporte, por seguridad o por ley) y no los usamos para entrenar modelos de IA.</p>
 
-    <h2>7. Cuánto tiempo se guardan</h2>
+    <h2>8. Cuánto tiempo se guardan</h2>
     <ul>
       <li>En tu PC: hasta que desconectas la cuenta (se borra el token) o borras la carpeta de la App.</li>
       <li>Los números de las oficinas se vuelven a pedir a cada red cuando las abres.</li>
+      <li><strong>Datos de YouTube:</strong> lo que se obtiene de los servicios de la API de YouTube (como los ID y enlaces de los videos que subiste y tus suscriptores) se guarda en tu PC como mucho 30 días y luego se borra solo; los números se vuelven a pedir a YouTube cada vez que abres la oficina de YouTube. Al desconectar YouTube en la App, se borran de tu PC el token y esos datos de YouTube, y se retira el acceso de la App en tu cuenta de Google.</li>
       <li>En nuestro servidor: la ficha y los contadores, mientras uses la App; los borramos si lo pides (ver <a href="borrar-datos.html#es">Borrar datos</a>).</li>
       <li>Datos de las compras: mientras exista tu licencia y el tiempo que las normas fiscales y contables nos obliguen a guardar la prueba de la venta. Si nos pides borrar tus datos, los separamos de tu instalación, pero el registro del pago se guarda ese tiempo. PayPal guarda sus propios registros según su política.</li>
     </ul>
 
-    <h2>8. Lo que puedes hacer</h2>
+    <h2>9. Lo que puedes hacer</h2>
     <p>Puedes desconectar cada red en la App (<em>Cuentas → Desconectar</em>) y quitar el acceso en la propia red:</p>
     <ul>
       <li>Google / YouTube: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></li>
@@ -201,16 +227,16 @@
     </ul>
     <p>Puedes pedirnos ver, corregir o borrar los datos de nuestro servidor escribiendo a <a href="mailto:getcomponentstudio@gmail.com">getcomponentstudio@gmail.com</a>. Instrucciones: <a href="borrar-datos.html#es">Borrar datos</a>.</p>
 
-    <h2>9. Seguridad</h2>
+    <h2>10. Seguridad</h2>
     <p>Las conexiones usan HTTPS. Los tokens se cifran en tu PC. La base de datos y el almacén están cerrados al público (solo entran nuestras funciones del servidor), y los secretos de la App están en Google Secret Manager.</p>
 
-    <h2>10. Menores</h2>
+    <h2>11. Menores</h2>
     <p>La App no está dirigida a menores de 13 años, e Instagram, TikTok y YouTube tienen sus propias edades mínimas. No conectes cuentas que no tengas permiso para gestionar.</p>
 
-    <h2>11. Cambios</h2>
+    <h2>12. Cambios</h2>
     <p>Si esta política cambia, actualizaremos esta página y su fecha. Los cambios importantes también se avisarán en la App.</p>
 
-    <h2>12. Contacto</h2>
+    <h2>13. Contacto</h2>
     <p>GetComponent Studio, República Dominicana. Correo: <a href="mailto:getcomponentstudio@gmail.com">getcomponentstudio@gmail.com</a>.</p>
   </article>
 </main>
