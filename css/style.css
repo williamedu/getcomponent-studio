@@ -313,6 +313,8 @@ ul { list-style: none; }
 .pad__top .card__icon { margin-bottom: 0; }
 .pad__redes { display: flex; gap: 10px; }
 .pad__redes img { width: 36px; height: 36px; image-rendering: pixelated; }
+/* YouTube: su icono oficial, sin pixelar y con su proporción (revisión de la API de YouTube) */
+.pad__redes img.yt { width: auto; height: 36px; margin-right: 6px; image-rendering: auto; }
 
 /* Wallsmith poster: phone with gameplay */
 .wall { justify-content: space-between; }
