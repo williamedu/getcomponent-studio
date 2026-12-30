@@ -63,6 +63,8 @@
     'pad.sub': 'Your office that posts for you · PC (Windows)',
     'pad.text': 'A pixel-art office that works on your social media for you. Its staff cut your long videos into clips, add subtitles, write titles and descriptions, and publish them on YouTube, Instagram and TikTok at the time you choose. They can also reply to people who comment on your videos. Everything runs on your PC and nothing is published without your approval.',
     'pad.more': 'Learn more →', 'pad.privacy': 'Privacy Policy →', 'pad.terms': 'Terms →',
+    'mah.sub': 'Trading bot · Coming soon', 'mah.more': 'See its performance →',
+    'mah.text': 'A robot that trades on its own, mostly gold and Bitcoin. For now it works on a demo account. Visit it to see its performance; it will be available to the public very soon.',
   };
   const nodes = $$('[data-i18n]');
   const es = Object.fromEntries(nodes.map(n => [n.dataset.i18n, n.textContent]));
